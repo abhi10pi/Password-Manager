@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shield-Pass</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <nav>
+        <div>Shield-Pass</div>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>XOXO</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Password Managers</h1>
+        <h1>Your passwords <span id="alert">(Copied!)</span></h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis quia veniam cupiditate doloribus quas
+            pariatur, facilis earum molestiae, illo incidunt, ab reprehenderit cum atque ex! Quam pariatur mollitia
+            explicabo reprehenderit.</p>
+
+        <table>
+            <tr>
+                <th>website</th>
+                <th>username</th>
+                <th>password</th>
+                <th>acctions</th>
+            </tr>
+            <tr>
+                <td>Instagram</td>
+                <td>abhi@124</td>
+                <td>123sdfa</td>
+                <td>delete</td>
+            </tr>
+        </table>
+
+        <h2>Add a password</h2>
+        <form action="/submit" method="post">
+            <label for="website">Website : </label>
+            <input type="text"  id="website" name="website" requried><br><br>
+
+            <label for="username">Username : </label>
+            <input type="text"  id="username" name="username" requried><br><br>
+
+            <label for="password">Password : </label>
+            <input type="text" id="password" name="password" requried><br><br>
+
+
+            <button class="btn" type="submit">Submit</button>
+
+
+        </form>
+
+    </div>
+    <marquee direction="right" onmouseover="this.stop();" onmouseout="this.start();">
+        🔐 Keep Your Password Safe with Shield-Pass
+    </marquee>
+    <script src="/index.js"></script>
+</body>
+
+</html>
